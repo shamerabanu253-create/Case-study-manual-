@@ -1,0 +1,17 @@
+public class Main {
+    static void checkNumber(int n) throws Exception {
+        if (n < 0) {
+            throw new Exception("Invalid number: " + n);
+        } else {
+            System.out.println("Valid number: " + n);
+        }
+    }
+
+    public static void main(String[] args) {
+        try {
+            checkNumber(-10);  // manually triggers exception
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+    }
+}
